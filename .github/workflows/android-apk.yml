@@ -1,1 +1,14 @@
-Automatizar a criação do APK Android do Escola do Caderno.
+name: Android APK
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verificar projeto
+        run: |
+          ls -la
+          test -f project.godot
