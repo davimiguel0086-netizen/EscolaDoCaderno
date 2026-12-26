@@ -1,0 +1,17 @@
+ESCOLA DO CADERNO — PROJETO GODOT
+
+Este é um protótipo original inspirado no estilo de jogos de escola e perseguição; não modifica os arquivos do Baldi's Basics original.
+
+MECÂNICA:
+- O primeiro caderno é coletado sem ativar perseguição.
+- O segundo caderno ativa a perseguição.
+- O personagem da imagem aparece flutuando e segue o jogador.
+- Controles na tela: setas direcionais.
+
+COMO ABRIR:
+1. Instale Godot 4 em um computador.
+2. Extraia a pasta EscolaDoCaderno.
+3. Abra o arquivo project.godot pelo Godot.
+4. Para gerar APK: configure os modelos de exportação Android e o SDK Android no Godot e use Projeto > Exportar > Android.
+
+Ainda não é um APK pronto. É o projeto-fonte para abrir e exportar no Godot. A compilação Android precisa do ambiente de exportação configurado.
